@@ -134,3 +134,7 @@ LLM inference can be swapped for any OpenAI-compatible local runtime — **oMLX,
 ## License
 
 MIT
+
+## Repository profile
+
+- [View the repository profile](https://sw30labs.github.io/genai-regulatory-intel/profile/)
